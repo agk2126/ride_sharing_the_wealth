@@ -1,0 +1,956 @@
+﻿msa_code,msa_name,median_household_income_2010
+10020,"Abbeville, LA Micro Area",42693
+10100,"Aberdeen, SD Micro Area",45694
+10140,"Aberdeen, WA Micro Area",41899
+10180,"Abilene, TX Metro Area",42286
+10220,"Ada, OK Micro Area",37484
+10260,"Adjuntas, PR Micro Area",11983
+10300,"Adrian, MI Micro Area",48618
+10380,"Aguadilla-Isabela-San Sebasti?n, PR Metro Area",13489
+10420,"Akron, OH Metro Area",48570
+10460,"Alamogordo, NM Micro Area",39615
+10500,"Albany, GA Metro Area",36828
+10540,"Albany-Lebanon, OR Micro Area",45832
+10580,"Albany-Schenectady-Troy, NY Metro Area",57781
+10620,"Albemarle, NC Micro Area",44802
+10660,"Albert Lea, MN Micro Area",43090
+10700,"Albertville, AL Micro Area",37661
+10740,"Albuquerque, NM Metro Area",48107
+10760,"Alexander City, AL Micro Area",36488
+10780,"Alexandria, LA Metro Area",40571
+10820,"Alexandria, MN Micro Area",46789
+10860,"Alice, TX Micro Area",37020
+10880,"Allegan, MI Micro Area",50240
+10900,"Allentown-Bethlehem-Easton, PA-NJ Metro Area",56908
+10940,"Alma, MI Micro Area",40114
+10980,"Alpena, MI Micro Area",36695
+11020,"Altoona, PA Metro Area",42363
+11060,"Altus, OK Micro Area",41437
+11100,"Amarillo, TX Metro Area",46384
+11140,"Americus, GA Micro Area",32873
+11180,"Ames, IA Metro Area",48248
+11220,"Amsterdam, NY Micro Area",42603
+11260,"Anchorage, AK Metro Area",71769
+11300,"Anderson, IN Metro Area",43256
+11340,"Anderson, SC Metro Area",42871
+11380,"Andrews, TX Micro Area",48699
+11420,"Angola, IN Micro Area",47479
+11460,"Ann Arbor, MI Metro Area",59065
+11500,"Anniston-Oxford, AL Metro Area",38407
+11540,"Appleton, WI Metro Area",57036
+11580,"Arcadia, FL Micro Area",35979
+11620,"Ardmore, OK Micro Area",39172
+11660,"Arkadelphia, AR Micro Area",31968
+11700,"Asheville, NC Metro Area",44059
+11740,"Ashland, OH Micro Area",44542
+11780,"Ashtabula, OH Micro Area",42139
+11820,"Astoria, OR Micro Area",42223
+11860,"Atchison, KS Micro Area",44175
+11900,"Athens, OH Micro Area",31559
+11940,"Athens, TN Micro Area",37146
+11980,"Athens, TX Micro Area",39779
+12020,"Athens-Clarke County, GA Metro Area",40627
+12060,"Atlanta-Sandy Springs-Marietta, GA Metro Area",57550
+12100,"Atlantic City-Hammonton, NJ Metro Area",54766
+12140,"Auburn, IN Micro Area",46722
+12180,"Auburn, NY Micro Area",48415
+12220,"Auburn-Opelika, AL Metro Area",40894
+12260,"Augusta-Richmond County, GA-SC Metro Area",44354
+12300,"Augusta-Waterville, ME Micro Area",45973
+12380,"Austin, MN Micro Area",44497
+12420,"Austin-Round Rock-San Marcos, TX Metro Area",57561
+12460,"Bainbridge, GA Micro Area",33297
+12540,"Bakersfield-Delano, CA Metro Area",47089
+12580,"Baltimore-Towson, MD Metro Area",66195
+12620,"Bangor, ME Metro Area",42658
+12660,"Baraboo, WI Micro Area",50390
+12700,"Barnstable Town, MA Metro Area",60317
+12740,"Barre, VT Micro Area",55313
+12780,"Bartlesville, OK Micro Area",44823
+12820,"Bastrop, LA Micro Area",31781
+12860,"Batavia, NY Micro Area",49750
+12900,"Batesville, AR Micro Area",34625
+12940,"Baton Rouge, LA Metro Area",48536
+12980,"Battle Creek, MI Metro Area",42568
+13020,"Bay City, MI Metro Area",44659
+13060,"Bay City, TX Micro Area",43205
+13100,"Beatrice, NE Micro Area",43311
+13140,"Beaumont-Port Arthur, TX Metro Area",45029
+13180,"Beaver Dam, WI Micro Area",52571
+13220,"Beckley, WV Micro Area",38036
+13260,"Bedford, IN Micro Area",40380
+13300,"Beeville, TX Micro Area",40278
+13340,"Bellefontaine, OH Micro Area",46493
+13380,"Bellingham, WA Metro Area",49031
+13420,"Bemidji, MN Micro Area",43394
+13460,"Bend, OR Metro Area",53071
+13500,"Bennettsville, SC Micro Area",27688
+13540,"Bennington, VT Micro Area",47396
+13620,"Berlin, NH-VT Micro Area",41081
+13660,"Big Rapids, MI Micro Area",35887
+13700,"Big Spring, TX Micro Area",39574
+13740,"Billings, MT Metro Area",48661
+13780,"Binghamton, NY Metro Area",46038
+13820,"Birmingham-Hoover, AL Metro Area",47760
+13860,"Bishop, CA Micro Area",44808
+13900,"Bismarck, ND Metro Area",52882
+13940,"Blackfoot, ID Micro Area",44128
+13980,"Blacksburg-Christiansburg-Radford, VA Metro Area",41377
+14020,"Bloomington, IN Metro Area",39915
+14060,"Bloomington-Normal, IL Metro Area",57642
+14100,"Bloomsburg-Berwick, PA Micro Area",43233
+14140,"Bluefield, WV-VA Micro Area",33352
+14180,"Blytheville, AR Micro Area",33407
+14220,"Bogalusa, LA Micro Area",30363
+14260,"Boise City-Nampa, ID Metro Area",50998
+14300,"Bonham, TX Micro Area",44551
+14340,"Boone, IA Micro Area",49578
+14380,"Boone, NC Micro Area",31967
+14420,"Borger, TX Micro Area",42213
+14460,"Boston-Cambridge-Quincy, MA-NH Metro Area",69983
+14500,"Boulder, CO Metro Area",64839
+14540,"Bowling Green, KY Metro Area",43088
+14580,"Bozeman, MT Micro Area",50136
+14620,"Bradford, PA Micro Area",40097
+14660,"Brainerd, MN Micro Area",44075
+14700,"Branson, MO Micro Area",39811
+14740,"Bremerton-Silverdale, WA Metro Area",59549
+14780,"Brenham, TX Micro Area",43159
+14820,"Brevard, NC Micro Area",39408
+14860,"Bridgeport-Stamford-Norwalk, CT Metro Area",81268
+14940,"Brigham City, UT Micro Area",55135
+15020,"Brookhaven, MS Micro Area",38405
+15060,"Brookings, OR Micro Area",37469
+15100,"Brookings, SD Micro Area",45134
+15140,"Brownsville, TN Micro Area",32414
+15180,"Brownsville-Harlingen, TX Metro Area",31264
+15220,"Brownwood, TX Micro Area",38832
+15260,"Brunswick, GA Metro Area",46440
+15340,"Bucyrus, OH Micro Area",41228
+15380,"Buffalo-Niagara Falls, NY Metro Area",47093
+15420,"Burley, ID Micro Area",40134
+15460,"Burlington, IA-IL Micro Area",42140
+15500,"Burlington, NC Metro Area",44167
+15540,"Burlington-South Burlington, VT Metro Area",58075
+15580,"Butte-Silver Bow, MT Micro Area",37986
+15620,"Cadillac, MI Micro Area",40128
+15660,"Calhoun, GA Micro Area",40916
+15700,"Cambridge, MD Micro Area",45151
+15740,"Cambridge, OH Micro Area",37573
+15780,"Camden, AR Micro Area",31505
+15820,"Campbellsville, KY Micro Area",35378
+15860,"Ca?on City, CO Micro Area",37847
+15900,"Canton, IL Micro Area",41268
+15940,"Canton-Massillon, OH Metro Area",44788
+15980,"Cape Coral-Fort Myers, FL Metro Area",50014
+16020,"Cape Girardeau-Jackson, MO-IL Metro Area",42278
+16060,"Carbondale, IL Micro Area",32169
+16100,"Carlsbad-Artesia, NM Micro Area",46583
+16180,"Carson City, NV Metro Area",52067
+16220,"Casper, WY Metro Area",50936
+16260,"Cedar City, UT Micro Area",42247
+16300,"Cedar Rapids, IA Metro Area",53334
+16340,"Cedartown, GA Micro Area",38646
+16380,"Celina, OH Micro Area",49719
+16420,"Central City, KY Micro Area",36750
+16460,"Centralia, IL Micro Area",38974
+16500,"Centralia, WA Micro Area",43874
+16540,"Chambersburg, PA Micro Area",51035
+16580,"Champaign-Urbana, IL Metro Area",46354
+16620,"Charleston, WV Metro Area",42795
+16660,"Charleston-Mattoon, IL Micro Area",37428
+16700,"Charleston-North Charleston-Summerville, SC Metro Area",50335
+16740,"Charlotte-Gastonia-Rock Hill, NC-SC Metro Area",53471
+16820,"Charlottesville, VA Metro Area",56592
+16860,"Chattanooga, TN-GA Metro Area",43623
+16900,"Chester, SC Micro Area",32743
+16940,"Cheyenne, WY Metro Area",52824
+16980,"Chicago-Joliet-Naperville, IL-IN-WI Metro Area",60574
+17020,"Chico, CA Metro Area",43170
+17060,"Chillicothe, OH Micro Area",42626
+17140,"Cincinnati-Middletown, OH-KY-IN Metro Area",53651
+17200,"Claremont, NH Micro Area",50689
+17220,"Clarksburg, WV Micro Area",37758
+17260,"Clarksdale, MS Micro Area",24726
+17300,"Clarksville, TN-KY Metro Area",44415
+17340,"Clearlake, CA Micro Area",39491
+17380,"Cleveland, MS Micro Area",26005
+17420,"Cleveland, TN Metro Area",39501
+17460,"Cleveland-Elyria-Mentor, OH Metro Area",48514
+17500,"Clewiston, FL Micro Area",37298
+17540,"Clinton, IA Micro Area",46170
+17580,"Clovis, NM Micro Area",38090
+17620,"Coamo, PR Micro Area",14059
+17660,"Coeur d'Alene, ID Metro Area",46336
+17700,"Coffeyville, KS Micro Area",40603
+17740,"Coldwater, MI Micro Area",42133
+17780,"College Station-Bryan, TX Metro Area",38426
+17820,"Colorado Springs, CO Metro Area",56358
+17860,"Columbia, MO Metro Area",45556
+17900,"Columbia, SC Metro Area",48311
+17940,"Columbia, TN Micro Area",46278
+17980,"Columbus, GA-AL Metro Area",41323
+18020,"Columbus, IN Metro Area",52742
+18060,"Columbus, MS Micro Area",37607
+18100,"Columbus, NE Micro Area",49523
+18140,"Columbus, OH Metro Area",52910
+18180,"Concord, NH Micro Area",63012
+18220,"Connersville, IN Micro Area",37038
+18260,"Cookeville, TN Micro Area",34505
+18300,"Coos Bay, OR Micro Area",37491
+18340,"Corbin, KY Micro Area",28122
+18380,"Cordele, GA Micro Area",29960
+18420,"Corinth, MS Micro Area",32342
+18460,"Cornelia, GA Micro Area",40192
+18500,"Corning, NY Micro Area",43867
+18580,"Corpus Christi, TX Metro Area",43534
+18620,"Corsicana, TX Micro Area",41654
+18660,"Cortland, NY Micro Area",45338
+18700,"Corvallis, OR Metro Area",48012
+18740,"Coshocton, OH Micro Area",39469
+18820,"Crawfordsville, IN Micro Area",47694
+18860,"Crescent City, CA Micro Area",36118
+18880,"Crestview-Fort Walton Beach-Destin, FL Metro Area",54242
+18900,"Crossville, TN Micro Area",36813
+18940,"Crowley, LA Micro Area",37261
+18980,"Cullman, AL Micro Area",38567
+19020,"Culpeper, VA Micro Area",65132
+19060,"Cumberland, MD-WV Metro Area",37327
+19100,"Dallas-Fort Worth-Arlington, TX Metro Area",56349
+19140,"Dalton, GA Metro Area",41111
+19180,"Danville, IL Metro Area",39456
+19220,"Danville, KY Micro Area",36209
+19260,"Danville, VA Metro Area",35049
+19300,"Daphne-Fairhope-Foley, AL Micro Area",50147
+19340,"Davenport-Moline-Rock Island, IA-IL Metro Area",48410
+19380,"Dayton, OH Metro Area",47381
+19460,"Decatur, AL Metro Area",43470
+19500,"Decatur, IL Metro Area",44337
+19540,"Decatur, IN Micro Area",43317
+19580,"Defiance, OH Micro Area",44480
+19620,"Del Rio, TX Micro Area",36993
+19660,"Deltona-Daytona Beach-Ormond Beach, FL Metro Area",44400
+19700,"Deming, NM Micro Area",27997
+19740,"Denver-Aurora-Broomfield, CO Metro Area",60137
+19760,"DeRidder, LA Micro Area",45202
+19780,"Des Moines-West Des Moines, IA Metro Area",57454
+19820,"Detroit-Warren-Livonia, MI Metro Area",52409
+19860,"Dickinson, ND Micro Area",49712
+19900,"Dillon, SC Micro Area",26818
+19940,"Dixon, IL Micro Area",48502
+19980,"Dodge City, KS Micro Area",46621
+20020,"Dothan, AL Metro Area",38846
+20060,"Douglas, GA Micro Area",34844
+20100,"Dover, DE Metro Area",53183
+20140,"Dublin, GA Micro Area",36676
+20180,"DuBois, PA Micro Area",37130
+20220,"Dubuque, IA Metro Area",48573
+20260,"Duluth, MN-WI Metro Area",45479
+20300,"Dumas, TX Micro Area",44216
+20340,"Duncan, OK Micro Area",43524
+20380,"Dunn, NC Micro Area",42853
+20420,"Durango, CO Micro Area",56422
+20460,"Durant, OK Micro Area",37230
+20500,"Durham-Chapel Hill, NC Metro Area",50889
+20540,"Dyersburg, TN Micro Area",36856
+20580,"Eagle Pass, TX Micro Area",28813
+20620,"East Liverpool-Salem, OH Micro Area",39502
+20660,"Easton, MD Micro Area",63017
+20700,"East Stroudsburg, PA Micro Area",56733
+20740,"Eau Claire, WI Metro Area",46975
+20780,"Edwards, CO Micro Area",67078
+20820,"Effingham, IL Micro Area",49509
+20900,"El Campo, TX Micro Area",41148
+20940,"El Centro, CA Metro Area",38685
+20980,"El Dorado, AR Micro Area",36464
+21020,"Elizabeth City, NC Micro Area",45876
+21060,"Elizabethtown, KY Metro Area",46467
+21120,"Elk City, OK Micro Area",43642
+21140,"Elkhart-Goshen, IN Metro Area",47258
+21220,"Elko, NV Micro Area",66850
+21260,"Ellensburg, WA Micro Area",41232
+21300,"Elmira, NY Metro Area",44502
+21340,"El Paso, TX Metro Area",36333
+21380,"Emporia, KS Micro Area",37282
+21420,"Enid, OK Micro Area",40636
+21460,"Enterprise-Ozark, AL Micro Area",42961
+21500,"Erie, PA Metro Area",43595
+21540,"Escanaba, MI Micro Area",41951
+21580,"Espanola, NM Micro Area",41437
+21640,"Eufaula, AL-GA Micro Area",32716
+21660,"Eugene-Springfield, OR Metro Area",42923
+21700,"Eureka-Arcata-Fortuna, CA Micro Area",40089
+21740,"Evanston, WY Micro Area",58346
+21780,"Evansville, IN-KY Metro Area",46284
+21820,"Fairbanks, AK Metro Area",66598
+21860,"Fairmont, MN Micro Area",43960
+21900,"Fairmont, WV Micro Area",38115
+21940,"Fajardo, PR Metro Area",19627
+21980,"Fallon, NV Micro Area",51597
+22020,"Fargo, ND-MN Metro Area",48284
+22060,"Faribault-Northfield, MN Micro Area",58771
+22100,"Farmington, MO Micro Area",38589
+22140,"Farmington, NM Metro Area",46189
+22180,"Fayetteville, NC Metro Area",43741
+22220,"Fayetteville-Springdale-Rogers, AR-MO Metro Area",45466
+22260,"Fergus Falls, MN Micro Area",43478
+22280,"Fernley, NV Micro Area",48433
+22300,"Findlay, OH Micro Area",49070
+22340,"Fitzgerald, GA Micro Area",31497
+22380,"Flagstaff, AZ Metro Area",49510
+22420,"Flint, MI Metro Area",43483
+22500,"Florence, SC Metro Area",39886
+22520,"Florence-Muscle Shoals, AL Metro Area",39460
+22540,"Fond du Lac, WI Metro Area",51549
+22580,"Forest City, NC Micro Area",35364
+22620,"Forrest City, AR Micro Area",27019
+22660,"Fort Collins-Loveland, CO Metro Area",56447
+22700,"Fort Dodge, IA Micro Area",40806
+22780,"Fort Leonard Wood, MO Micro Area",43155
+22800,"Fort Madison-Keokuk, IA-MO Micro Area",41643
+22820,"Fort Morgan, CO Micro Area",43111
+22840,"Fort Payne, AL Micro Area",35065
+22860,"Fort Polk South, LA Micro Area",42554
+22900,"Fort Smith, AR-OK Metro Area",38295
+22980,"Fort Valley, GA Micro Area",41014
+23060,"Fort Wayne, IN Metro Area",48866
+23140,"Frankfort, IN Micro Area",48416
+23180,"Frankfort, KY Micro Area",49486
+23240,"Fredericksburg, TX Micro Area",52682
+23300,"Freeport, IL Micro Area",43304
+23340,"Fremont, NE Micro Area",42849
+23380,"Fremont, OH Micro Area",48056
+23420,"Fresno, CA Metro Area",46430
+23460,"Gadsden, AL Metro Area",36422
+23500,"Gaffney, SC Micro Area",34132
+23540,"Gainesville, FL Metro Area",40528
+23580,"Gainesville, GA Metro Area",50876
+23620,"Gainesville, TX Micro Area",48899
+23660,"Galesburg, IL Micro Area",40091
+23700,"Gallup, NM Micro Area",31335
+23780,"Garden City, KS Micro Area",50454
+23820,"Gardnerville Ranchos, NV Micro Area",60721
+23860,"Georgetown, SC Micro Area",42666
+23900,"Gettysburg, PA Micro Area",56529
+23940,"Gillette, WY Micro Area",76576
+23980,"Glasgow, KY Micro Area",37350
+24020,"Glens Falls, NY Metro Area",50149
+24100,"Gloversville, NY Micro Area",43240
+24140,"Goldsboro, NC Metro Area",41224
+24180,"Granbury, TX Micro Area",54583
+24220,"Grand Forks, ND-MN Metro Area",45266
+24260,"Grand Island, NE Micro Area",46066
+24300,"Grand Junction, CO Metro Area",52067
+24340,"Grand Rapids-Wyoming, MI Metro Area",49049
+24380,"Grants, NM Micro Area",37361
+24420,"Grants Pass, OR Micro Area",38035
+24460,"Great Bend, KS Micro Area",43763
+24500,"Great Falls, MT Metro Area",42389
+24540,"Greeley, CO Metro Area",55596
+24580,"Green Bay, WI Metro Area",51952
+24620,"Greeneville, TN Micro Area",36867
+24660,"Greensboro-High Point, NC Metro Area",43588
+24700,"Greensburg, IN Micro Area",46894
+24740,"Greenville, MS Micro Area",27797
+24780,"Greenville, NC Metro Area",38916
+24820,"Greenville, OH Micro Area",44280
+24860,"Greenville-Mauldin-Easley, SC Metro Area",44705
+24900,"Greenwood, MS Micro Area",23214
+24940,"Greenwood, SC Micro Area",38797
+24980,"Grenada, MS Micro Area",32901
+25020,"Guayama, PR Metro Area",16063
+25060,"Gulfport-Biloxi, MS Metro Area",45353
+25100,"Guymon, OK Micro Area",44623
+25180,"Hagerstown-Martinsburg, MD-WV Metro Area",51661
+25220,"Hammond, LA Micro Area",38957
+25260,"Hanford-Corcoran, CA Metro Area",48684
+25300,"Hannibal, MO Micro Area",41990
+25340,"Harriman, TN Micro Area",42698
+25380,"Harrisburg, IL Micro Area",35644
+25420,"Harrisburg-Carlisle, PA Metro Area",55372
+25460,"Harrison, AR Micro Area",35074
+25500,"Harrisonburg, VA Metro Area",45805
+25540,"Hartford-West Hartford-East Hartford, CT Metro Area",66155
+25580,"Hastings, NE Micro Area",44233
+25620,"Hattiesburg, MS Metro Area",39273
+25660,"Havre, MT Micro Area",43606
+25700,"Hays, KS Micro Area",44543
+25720,"Heber, UT Micro Area",65204
+25740,"Helena, MT Micro Area",50943
+25760,"Helena-West Helena, AR Micro Area",27361
+25780,"Henderson, NC Micro Area",34025
+25820,"Hereford, TX Micro Area",41127
+25860,"Hickory-Lenoir-Morganton, NC Metro Area",40346
+25900,"Hilo, HI Micro Area",54996
+25940,"Hilton Head Island-Beaufort, SC Micro Area",53164
+25980,"Hinesville-Fort Stewart, GA Metro Area",42489
+26020,"Hobbs, NM Micro Area",43910
+26100,"Holland-Grand Haven, MI Metro Area",55095
+26140,"Homosassa Springs, FL Micro Area",37933
+26180,"Honolulu, HI Metro Area",70093
+26220,"Hood River, OR Micro Area",51307
+26260,"Hope, AR Micro Area",36322
+26300,"Hot Springs, AR Metro Area",36844
+26340,"Houghton, MI Micro Area",34465
+26380,"Houma-Bayou Cane-Thibodaux, LA Metro Area",48058
+26420,"Houston-Sugar Land-Baytown, TX Metro Area",55207
+26460,"Hudson, NY Micro Area",55546
+26480,"Humboldt, TN Micro Area",35947
+26500,"Huntingdon, PA Micro Area",41700
+26540,"Huntington, IN Micro Area",45964
+26580,"Huntington-Ashland, WV-KY-OH Metro Area",36607
+26620,"Huntsville, AL Metro Area",53870
+26660,"Huntsville, TX Micro Area",34259
+26700,"Huron, SD Micro Area",40716
+26740,"Hutchinson, KS Micro Area",41431
+26780,"Hutchinson, MN Micro Area",58544
+26820,"Idaho Falls, ID Metro Area",50767
+26860,"Indiana, PA Micro Area",40225
+26900,"Indianapolis-Carmel, IN Metro Area",53085
+26940,"Indianola, MS Micro Area",25012
+26980,"Iowa City, IA Metro Area",51226
+27020,"Iron Mountain, MI-WI Micro Area",42005
+27060,"Ithaca, NY Metro Area",48655
+27100,"Jackson, MI Metro Area",46117
+27140,"Jackson, MS Metro Area",45447
+27180,"Jackson, TN Metro Area",40143
+27220,"Jackson, WY-ID Micro Area",62665
+27260,"Jacksonville, FL Metro Area",52838
+27300,"Jacksonville, IL Micro Area",45461
+27340,"Jacksonville, NC Metro Area",43561
+27380,"Jacksonville, TX Micro Area",36966
+27420,"Jamestown, ND Micro Area",44620
+27460,"Jamestown-Dunkirk-Fredonia, NY Micro Area",40639
+27500,"Janesville, WI Metro Area",49716
+27540,"Jasper, IN Micro Area",49695
+27580,"Jayuya, PR Micro Area",15556
+27620,"Jefferson City, MO Metro Area",51164
+27660,"Jennings, LA Micro Area",42907
+27700,"Jesup, GA Micro Area",37340
+27740,"Johnson City, TN Metro Area",37572
+27780,"Johnstown, PA Metro Area",39574
+27860,"Jonesboro, AR Metro Area",37576
+27900,"Joplin, MO Metro Area",38844
+27940,"Juneau, AK Micro Area",75517
+27980,"Kahului-Wailuku, HI Micro Area",63989
+28020,"Kalamazoo-Portage, MI Metro Area",44723
+28060,"Kalispell, MT Micro Area",44998
+28100,"Kankakee-Bradley, IL Metro Area",50484
+28140,"Kansas City, MO-KS Metro Area",55749
+28180,"Kapaa, HI Micro Area",62531
+28260,"Kearney, NE Micro Area",48447
+28300,"Keene, NH Micro Area",53828
+28340,"Kendallville, IN Micro Area",45818
+28380,"Kennett, MO Micro Area",29375
+28420,"Kennewick-Pasco-Richland, WA Metro Area",54374
+28500,"Kerrville, TX Micro Area",43072
+28540,"Ketchikan, AK Micro Area",61695
+28580,"Key West, FL Micro Area",53821
+28620,"Kill Devil Hills, NC Micro Area",53889
+28660,"Killeen-Temple-Fort Hood, TX Metro Area",48228
+28700,"Kingsport-Bristol-Bristol, TN-VA Metro Area",37749
+28740,"Kingston, NY Metro Area",57584
+28780,"Kingsville, TX Micro Area",36659
+28820,"Kinston, NC Micro Area",33625
+28860,"Kirksville, MO Micro Area",31213
+28900,"Klamath Falls, OR Micro Area",41818
+28940,"Knoxville, TN Metro Area",46218
+28980,"Kodiak, AK Micro Area",60776
+29020,"Kokomo, IN Metro Area",46164
+29060,"Laconia, NH Micro Area",54929
+29100,"La Crosse, WI-MN Metro Area",49573
+29140,"Lafayette, IN Metro Area",43466
+29180,"Lafayette, LA Metro Area",46472
+29220,"La Follette, TN Micro Area",30686
+29260,"La Grande, OR Micro Area",42162
+29300,"LaGrange, GA Micro Area",41770
+29340,"Lake Charles, LA Metro Area",44368
+29380,"Lake City, FL Micro Area",38214
+29420,"Lake Havasu City-Kingman, AZ Metro Area",39785
+29460,"Lakeland-Winter Haven, FL Metro Area",43946
+29500,"Lamesa, TX Micro Area",33623
+29540,"Lancaster, PA Metro Area",54765
+29580,"Lancaster, SC Micro Area",38959
+29620,"Lansing-East Lansing, MI Metro Area",50392
+29660,"Laramie, WY Micro Area",42890
+29700,"Laredo, TX Metro Area",36684
+29740,"Las Cruces, NM Metro Area",36657
+29780,"Las Vegas, NM Micro Area",32213
+29820,"Las Vegas-Paradise, NV Metro Area",56258
+29860,"Laurel, MS Micro Area",34843
+29900,"Laurinburg, NC Micro Area",29368
+29940,"Lawrence, KS Metro Area",45831
+29980,"Lawrenceburg, TN Micro Area",34985
+30020,"Lawton, OK Metro Area",44012
+30060,"Lebanon, MO Micro Area",37294
+30100,"Lebanon, NH-VT Micro Area",52120
+30140,"Lebanon, PA Metro Area",52356
+30220,"Levelland, TX Micro Area",46430
+30260,"Lewisburg, PA Micro Area",45474
+30280,"Lewisburg, TN Micro Area",40435
+30300,"Lewiston, ID-WA Metro Area",43103
+30340,"Lewiston-Auburn, ME Metro Area",44470
+30380,"Lewistown, PA Micro Area",37539
+30420,"Lexington, NE Micro Area",41783
+30460,"Lexington-Fayette, KY Metro Area",48545
+30500,"Lexington Park, MD Micro Area",80053
+30580,"Liberal, KS Micro Area",41373
+30620,"Lima, OH Metro Area",43632
+30660,"Lincoln, IL Micro Area",48999
+30700,"Lincoln, NE Metro Area",51092
+30740,"Lincolnton, NC Micro Area",47450
+30780,"Little Rock-North Little Rock-Conway, AR Metro Area",46820
+30820,"Lock Haven, PA Micro Area",39354
+30860,"Logan, UT-ID Metro Area",46817
+30900,"Logansport, IN Micro Area",42587
+30940,"London, KY Micro Area",36787
+30980,"Longview, TX Metro Area",44276
+31020,"Longview, WA Metro Area",45877
+31060,"Los Alamos, NM Micro Area",103643
+31100,"Los Angeles-Long Beach-Santa Ana, CA Metro Area",59876
+31140,"Louisville/Jefferson County, KY-IN Metro Area",47823
+31180,"Lubbock, TX Metro Area",42415
+31260,"Lufkin, TX Micro Area",39148
+31300,"Lumberton, NC Micro Area",29667
+31340,"Lynchburg, VA Metro Area",44560
+31380,"Macomb, IL Micro Area",33702
+31420,"Macon, GA Metro Area",40746
+31460,"Madera-Chowchilla, CA Metro Area",46039
+31500,"Madison, IN Micro Area",42707
+31540,"Madison, WI Metro Area",59650
+31580,"Madisonville, KY Micro Area",39312
+31620,"Magnolia, AR Micro Area",35148
+31660,"Malone, NY Micro Area",42050
+31700,"Manchester-Nashua, NH Metro Area",69321
+31740,"Manhattan, KS Metro Area",43104
+31820,"Manitowoc, WI Micro Area",49354
+31860,"Mankato-North Mankato, MN Metro Area",51058
+31900,"Mansfield, OH Metro Area",42664
+31920,"Marble Falls, TX Micro Area",48187
+31940,"Marinette, WI-MI Micro Area",40522
+31980,"Marion, IN Micro Area",38985
+32020,"Marion, OH Micro Area",40511
+32060,"Marion-Herrin, IL Micro Area",40579
+32100,"Marquette, MI Micro Area",45130
+32140,"Marshall, MN Micro Area",46872
+32180,"Marshall, MO Micro Area",38818
+32220,"Marshall, TX Micro Area",44425
+32260,"Marshalltown, IA Micro Area",45232
+32270,"Marshfield-Wisconsin Rapids, WI Micro Area",47204
+32280,"Martin, TN Micro Area",32358
+32300,"Martinsville, VA Micro Area",33642
+32340,"Maryville, MO Micro Area",38621
+32380,"Mason City, IA Micro Area",45588
+32420,"Mayag?ez, PR Metro Area",15165
+32460,"Mayfield, KY Micro Area",35277
+32500,"Maysville, KY Micro Area",33547
+32540,"McAlester, OK Micro Area",39245
+32580,"McAllen-Edinburg-Mission, TX Metro Area",31879
+32620,"McComb, MS Micro Area",29944
+32660,"McMinnville, TN Micro Area",34946
+32700,"McPherson, KS Micro Area",53026
+32740,"Meadville, PA Micro Area",38924
+32780,"Medford, OR Metro Area",44142
+32820,"Memphis, TN-MS-AR Metro Area",46260
+32860,"Menomonie, WI Micro Area",48376
+32900,"Merced, CA Metro Area",43844
+32940,"Meridian, MS Micro Area",32281
+32980,"Merrill, WI Micro Area",46625
+33020,"Mexico, MO Micro Area",40935
+33060,"Miami, OK Micro Area",35483
+33100,"Miami-Fort Lauderdale-Pompano Beach, FL Metro Area",48839
+33140,"Michigan City-La Porte, IN Metro Area",46014
+33180,"Middlesborough, KY Micro Area",24724
+33220,"Midland, MI Micro Area",51103
+33260,"Midland, TX Metro Area",54945
+33300,"Milledgeville, GA Micro Area",34513
+33340,"Milwaukee-Waukesha-West Allis, WI Metro Area",53043
+33380,"Minden, LA Micro Area",35999
+33420,"Mineral Wells, TX Micro Area",41095
+33460,"Minneapolis-St. Paul-Bloomington, MN-WI Metro Area",65181
+33500,"Minot, ND Micro Area",47998
+33540,"Missoula, MT Metro Area",42887
+33580,"Mitchell, SD Micro Area",42355
+33620,"Moberly, MO Micro Area",36458
+33660,"Mobile, AL Metro Area",40996
+33700,"Modesto, CA Metro Area",51094
+33740,"Monroe, LA Metro Area",39705
+33780,"Monroe, MI Metro Area",55366
+33820,"Monroe, WI Micro Area",53088
+33860,"Montgomery, AL Metro Area",46404
+33940,"Montrose, CO Micro Area",46590
+33980,"Morehead City, NC Micro Area",46155
+34020,"Morgan City, LA Micro Area",40431
+34060,"Morgantown, WV Metro Area",39749
+34100,"Morristown, TN Metro Area",37656
+34140,"Moscow, ID Micro Area",36974
+34180,"Moses Lake, WA Micro Area",42572
+34220,"Moultrie, GA Micro Area",32902
+34260,"Mountain Home, AR Micro Area",35606
+34300,"Mountain Home, ID Micro Area",43089
+34340,"Mount Airy, NC Micro Area",37294
+34380,"Mount Pleasant, MI Micro Area",36880
+34420,"Mount Pleasant, TX Micro Area",39423
+34460,"Mount Sterling, KY Micro Area",33108
+34500,"Mount Vernon, IL Micro Area",40437
+34540,"Mount Vernon, OH Micro Area",45655
+34580,"Mount Vernon-Anacortes, WA Metro Area",54811
+34620,"Muncie, IN Metro Area",38066
+34660,"Murray, KY Micro Area",39194
+34700,"Muscatine, IA Micro Area",50850
+34740,"Muskegon-Norton Shores, MI Metro Area",40670
+34780,"Muskogee, OK Micro Area",37002
+34820,"Myrtle Beach-North Myrtle Beach-Conway, SC Metro Area",43142
+34860,"Nacogdoches, TX Micro Area",33189
+34900,"Napa, CA Metro Area",67389
+34940,"Naples-Marco Island, FL Metro Area",58106
+34980,"Nashville-Davidson--Murfreesboro--Franklin, TN Metro Area",51574
+35020,"Natchez, MS-LA Micro Area",27793
+35060,"Natchitoches, LA Micro Area",30326
+35100,"New Bern, NC Micro Area",43534
+35140,"Newberry, SC Micro Area",41815
+35220,"New Castle, IN Micro Area",41087
+35260,"New Castle, PA Micro Area",42570
+35300,"New Haven-Milford, CT Metro Area",61114
+35340,"New Iberia, LA Micro Area",41783
+35380,"New Orleans-Metairie-Kenner, LA Metro Area",47647
+35420,"New Philadelphia-Dover, OH Micro Area",42081
+35460,"Newport, TN Micro Area",28809
+35500,"Newton, IA Micro Area",46396
+35580,"New Ulm, MN Micro Area",47696
+35620,"New York-Northern New Jersey-Long Island, NY-NJ-PA Metro Area",63915
+35660,"Niles-Benton Harbor, MI Metro Area",42625
+35700,"Nogales, AZ Micro Area",36519
+35740,"Norfolk, NE Micro Area",45400
+35820,"North Platte, NE Micro Area",45293
+35840,"North Port-Bradenton-Sarasota, FL Metro Area",48679
+35860,"North Vernon, IN Micro Area",43755
+35900,"North Wilkesboro, NC Micro Area",33438
+35940,"Norwalk, OH Micro Area",47058
+35980,"Norwich-New London, CT Metro Area",65419
+36020,"Oak Harbor, WA Micro Area",57190
+36060,"Oak Hill, WV Micro Area",31912
+36100,"Ocala, FL Metro Area",40339
+36140,"Ocean City, NJ Metro Area",54292
+36180,"Ocean Pines, MD Micro Area",55487
+36220,"Odessa, TX Metro Area",45815
+36260,"Ogden-Clearfield, UT Metro Area",60796
+36300,"Ogdensburg-Massena, NY Micro Area",42303
+36340,"Oil City, PA Micro Area",39812
+36380,"Okeechobee, FL Micro Area",38339
+36420,"Oklahoma City, OK Metro Area",46999
+36460,"Olean, NY Micro Area",42466
+36500,"Olympia, WA Metro Area",60930
+36540,"Omaha-Council Bluffs, NE-IA Metro Area",55158
+36580,"Oneonta, NY Micro Area",45268
+36620,"Ontario, OR-ID Micro Area",41159
+36660,"Opelousas-Eunice, LA Micro Area",31813
+36700,"Orangeburg, SC Micro Area",32849
+36740,"Orlando-Kissimmee-Sanford, FL Metro Area",50602
+36780,"Oshkosh-Neenah, WI Metro Area",50974
+36820,"Oskaloosa, IA Micro Area",45025
+36860,"Ottawa-Streator, IL Micro Area",50295
+36900,"Ottumwa, IA Micro Area",40093
+36940,"Owatonna, MN Micro Area",55321
+36980,"Owensboro, KY Metro Area",42799
+37020,"Owosso, MI Micro Area",46453
+37060,"Oxford, MS Micro Area",39080
+37100,"Oxnard-Thousand Oaks-Ventura, CA Metro Area",75348
+37140,"Paducah, KY-IL Micro Area",41288
+37220,"Pahrump, NV Micro Area",41181
+37260,"Palatka, FL Micro Area",34645
+37300,"Palestine, TX Micro Area",40378
+37340,"Palm Bay-Melbourne-Titusville, FL Metro Area",49523
+37380,"Palm Coast, FL Metro Area",48090
+37420,"Pampa, TX Micro Area",40881
+37460,"Panama City-Lynn Haven-Panama City Beach, FL Metro Area",47770
+37500,"Paragould, AR Micro Area",38209
+37540,"Paris, TN Micro Area",36836
+37580,"Paris, TX Micro Area",38015
+37620,"Parkersburg-Marietta-Vienna, WV-OH Metro Area",41687
+37660,"Parsons, KS Micro Area",39049
+37700,"Pascagoula, MS Metro Area",47401
+37740,"Payson, AZ Micro Area",37580
+37780,"Pecos, TX Micro Area",32593
+37800,"Pella, IA Micro Area",53370
+37820,"Pendleton-Hermiston, OR Micro Area",45577
+37860,"Pensacola-Ferry Pass-Brent, FL Metro Area",47330
+37900,"Peoria, IL Metro Area",52451
+37940,"Peru, IN Micro Area",39485
+37980,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD Metro Area",60259
+38020,"Phoenix Lake-Cedar Ridge, CA Micro Area",47462
+38060,"Phoenix-Mesa-Glendale, AZ Metro Area",54700
+38100,"Picayune, MS Micro Area",40038
+38180,"Pierre, SD Micro Area",53251
+38200,"Pierre Part, LA Micro Area",45235
+38220,"Pine Bluff, AR Metro Area",36028
+38260,"Pittsburg, KS Micro Area",35286
+38300,"Pittsburgh, PA Metro Area",47497
+38340,"Pittsfield, MA Metro Area",48907
+38380,"Plainview, TX Micro Area",36509
+38420,"Platteville, WI Micro Area",43889
+38460,"Plattsburgh, NY Micro Area",47489
+38500,"Plymouth, IN Micro Area",50141
+38540,"Pocatello, ID Metro Area",44465
+38580,"Point Pleasant, WV-OH Micro Area",36683
+38620,"Ponca City, OK Micro Area",39505
+38660,"Ponce, PR Metro Area",16693
+38700,"Pontiac, IL Micro Area",50500
+38740,"Poplar Bluff, MO Micro Area",33525
+38780,"Portales, NM Micro Area",37762
+38820,"Port Angeles, WA Micro Area",44398
+38860,"Portland-South Portland-Biddeford, ME Metro Area",55380
+38900,"Portland-Vancouver-Hillsboro, OR-WA Metro Area",56275
+38940,"Port St. Lucie, FL Metro Area",47491
+39020,"Portsmouth, OH Micro Area",32812
+39060,"Pottsville, PA Micro Area",42315
+39100,"Poughkeepsie-Newburgh-Middletown, NY Metro Area",69671
+39140,"Prescott, AZ Metro Area",43290
+39220,"Price, UT Micro Area",41967
+39260,"Prineville, OR Micro Area",46059
+39300,"Providence-New Bedford-Fall River, RI-MA Metro Area",54920
+39340,"Provo-Orem, UT Metro Area",56770
+39380,"Pueblo, CO Metro Area",40699
+39420,"Pullman, WA Micro Area",36368
+39460,"Punta Gorda, FL Metro Area",45037
+39500,"Quincy, IL-MO Micro Area",43261
+39540,"Racine, WI Metro Area",53855
+39580,"Raleigh-Cary, NC Metro Area",60026
+39660,"Rapid City, SD Metro Area",46721
+39700,"Raymondville, TX Micro Area",22881
+39740,"Reading, PA Metro Area",53470
+39780,"Red Bluff, CA Micro Area",38137
+39820,"Redding, CA Metro Area",43944
+39860,"Red Wing, MN Micro Area",56366
+39900,"Reno-Sparks, NV Metro Area",55724
+39940,"Rexburg, ID Micro Area",38565
+39980,"Richmond, IN Micro Area",41123
+40060,"Richmond, VA Metro Area",57543
+40080,"Richmond-Berea, KY Micro Area",39689
+40100,"Rio Grande City-Roma, TX Micro Area",24441
+40140,"Riverside-San Bernardino-Ontario, CA Metro Area",56841
+40180,"Riverton, WY Micro Area",46397
+40220,"Roanoke, VA Metro Area",48032
+40260,"Roanoke Rapids, NC Micro Area",30488
+40300,"Rochelle, IL Micro Area",55733
+40340,"Rochester, MN Metro Area",62395
+40380,"Rochester, NY Metro Area",51810
+40420,"Rockford, IL Metro Area",49184
+40460,"Rockingham, NC Micro Area",30439
+40500,"Rockland, ME Micro Area",45264
+40540,"Rock Springs, WY Micro Area",69828
+40580,"Rocky Mount, NC Metro Area",40057
+40620,"Rolla, MO Micro Area",40260
+40660,"Rome, GA Metro Area",41066
+40700,"Roseburg, OR Micro Area",39711
+40740,"Roswell, NM Micro Area",37524
+40760,"Ruidoso, NM Micro Area",43750
+40780,"Russellville, AR Micro Area",38813
+40820,"Ruston, LA Micro Area",37354
+40860,"Rutland, VT Micro Area",47027
+40900,"Sacramento--Arden-Arcade--Roseville, CA Metro Area",60330
+40940,"Safford, AZ Micro Area",43714
+40980,"Saginaw-Saginaw Township North, MI Metro Area",42954
+41060,"St. Cloud, MN Metro Area",51572
+41100,"St. George, UT Metro Area",50050
+41140,"St. Joseph, MO-KS Metro Area",43769
+41180,"St. Louis, MO-IL Metro Area",53227
+41220,"St. Marys, GA Micro Area",49230
+41260,"St. Marys, PA Micro Area",43745
+41420,"Salem, OR Metro Area",46997
+41460,"Salina, KS Micro Area",45597
+41500,"Salinas, CA Metro Area",59271
+41540,"Salisbury, MD Metro Area",48582
+41580,"Salisbury, NC Micro Area",43596
+41620,"Salt Lake City, UT Metro Area",58677
+41660,"San Angelo, TX Metro Area",41489
+41700,"San Antonio-New Braunfels, TX Metro Area",49221
+41740,"San Diego-Carlsbad-San Marcos, CA Metro Area",63069
+41780,"Sandusky, OH Metro Area",46593
+41820,"Sanford, NC Micro Area",44120
+41860,"San Francisco-Oakland-Fremont, CA Metro Area",75707
+41900,"San Germ?n-Cabo Rojo, PR Metro Area",15245
+41940,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",86286
+41980,"San Juan-Caguas-Guaynabo, PR Metro Area",21097
+42020,"San Luis Obispo-Paso Robles, CA Metro Area",57365
+42060,"Santa Barbara-Santa Maria-Goleta, CA Metro Area",60078
+42100,"Santa Cruz-Watsonville, CA Metro Area",65253
+42140,"Santa Fe, NM Metro Area",52696
+42180,"Santa Isabel, PR Micro Area",17605
+42220,"Santa Rosa-Petaluma, CA Metro Area",63274
+42300,"Sault Ste. Marie, MI Micro Area",40194
+42340,"Savannah, GA Metro Area",47954
+42380,"Sayre, PA Micro Area",40543
+42420,"Scottsbluff, NE Micro Area",38903
+42460,"Scottsboro, AL Micro Area",36312
+42500,"Scottsburg, IN Micro Area",39588
+42540,"Scranton--Wilkes-Barre, PA Metro Area",43037
+42580,"Seaford, DE Micro Area",51046
+42620,"Searcy, AR Micro Area",39178
+42660,"Seattle-Tacoma-Bellevue, WA Metro Area",65400
+42680,"Sebastian-Vero Beach, FL Metro Area",47341
+42700,"Sebring, FL Micro Area",34946
+42740,"Sedalia, MO Micro Area",37658
+42780,"Selinsgrove, PA Micro Area",44713
+42820,"Selma, AL Micro Area",26029
+42860,"Seneca, SC Micro Area",42266
+42900,"Seneca Falls, NY Micro Area",46707
+42940,"Sevierville, TN Micro Area",41476
+42980,"Seymour, IN Micro Area",43980
+43060,"Shawnee, OK Micro Area",40085
+43100,"Sheboygan, WI Metro Area",51127
+43140,"Shelby, NC Micro Area",38208
+43180,"Shelbyville, TN Micro Area",38550
+43220,"Shelton, WA Micro Area",48104
+43260,"Sheridan, WY Micro Area",48141
+43300,"Sherman-Denison, TX Metro Area",46875
+43320,"Show Low, AZ Micro Area",39774
+43340,"Shreveport-Bossier City, LA Metro Area",41124
+43380,"Sidney, OH Micro Area",48475
+43420,"Sierra Vista-Douglas, AZ Micro Area",44876
+43460,"Sikeston, MO Micro Area",37716
+43500,"Silver City, NM Micro Area",36591
+43540,"Silverthorne, CO Micro Area",68750
+43580,"Sioux City, IA-NE-SD Metro Area",45542
+43620,"Sioux Falls, SD Metro Area",54183
+43660,"Snyder, TX Micro Area",42401
+43700,"Somerset, KY Micro Area",32771
+43740,"Somerset, PA Micro Area",39194
+43780,"South Bend-Mishawaka, IN-MI Metro Area",44731
+43860,"Southern Pines-Pinehurst, NC Micro Area",48319
+43900,"Spartanburg, SC Metro Area",42680
+43940,"Spearfish, SD Micro Area",42356
+43980,"Spencer, IA Micro Area",43542
+44020,"Spirit Lake, IA Micro Area",50174
+44060,"Spokane, WA Metro Area",47250
+44100,"Springfield, IL Metro Area",52426
+44140,"Springfield, MA Metro Area",50753
+44180,"Springfield, MO Metro Area",42328
+44220,"Springfield, OH Metro Area",44141
+44260,"Starkville, MS Micro Area",30320
+44300,"State College, PA Metro Area",47016
+44340,"Statesboro, GA Micro Area",34327
+44380,"Statesville-Mooresville, NC Micro Area",48962
+44420,"Staunton-Waynesboro, VA Micro Area",46776
+44500,"Stephenville, TX Micro Area",39200
+44540,"Sterling, CO Micro Area",40961
+44580,"Sterling, IL Micro Area",45266
+44600,"Steubenville-Weirton, OH-WV Metro Area",38185
+44620,"Stevens Point, WI Micro Area",51456
+44660,"Stillwater, OK Micro Area",34752
+44700,"Stockton, CA Metro Area",54341
+44740,"Storm Lake, IA Micro Area",43182
+44780,"Sturgis, MI Micro Area",44392
+44860,"Sulphur Springs, TX Micro Area",41642
+44900,"Summerville, GA Micro Area",32419
+44940,"Sumter, SC Metro Area",39137
+44980,"Sunbury, PA Micro Area",38387
+45000,"Susanville, CA Micro Area",50317
+45020,"Sweetwater, TX Micro Area",37102
+45060,"Syracuse, NY Metro Area",49920
+45140,"Tahlequah, OK Micro Area",32322
+45180,"Talladega-Sylacauga, AL Micro Area",36948
+45220,"Tallahassee, FL Metro Area",44129
+45260,"Tallulah, LA Micro Area",26441
+45300,"Tampa-St. Petersburg-Clearwater, FL Metro Area",46475
+45340,"Taos, NM Micro Area",35441
+45380,"Taylorville, IL Micro Area",41712
+45460,"Terre Haute, IN Metro Area",40530
+45500,"Texarkana, TX-Texarkana, AR Metro Area",41687
+45520,"The Dalles, OR Micro Area",42133
+45540,"The Villages, FL Micro Area",43079
+45580,"Thomaston, GA Micro Area",34509
+45620,"Thomasville, GA Micro Area",35797
+45640,"Thomasville-Lexington, NC Micro Area",44249
+45660,"Tiffin, OH Micro Area",42573
+45700,"Tifton, GA Micro Area",36847
+45740,"Toccoa, GA Micro Area",34938
+45780,"Toledo, OH Metro Area",45447
+45820,"Topeka, KS Metro Area",48601
+45860,"Torrington, CT Micro Area",69639
+45900,"Traverse City, MI Micro Area",48705
+45940,"Trenton-Ewing, NJ Metro Area",71217
+45980,"Troy, AL Micro Area",29181
+46020,"Truckee-Grass Valley, CA Micro Area",57121
+46060,"Tucson, AZ Metro Area",45521
+46100,"Tullahoma, TN Micro Area",40780
+46140,"Tulsa, OK Metro Area",46494
+46180,"Tupelo, MS Micro Area",38609
+46220,"Tuscaloosa, AL Metro Area",40293
+46260,"Tuskegee, AL Micro Area",27544
+46300,"Twin Falls, ID Micro Area",41939
+46340,"Tyler, TX Metro Area",46139
+46380,"Ukiah, CA Micro Area",43759
+46420,"Union, SC Micro Area",33470
+46460,"Union City, TN-KY Micro Area",38013
+46500,"Urbana, OH Micro Area",49246
+46540,"Utica-Rome, NY Metro Area",45709
+46580,"Utuado, PR Micro Area",13509
+46620,"Uvalde, TX Micro Area",35087
+46660,"Valdosta, GA Metro Area",38973
+46700,"Vallejo-Fairfield, CA Metro Area",68409
+46740,"Valley, AL Micro Area",31467
+46780,"Van Wert, OH Micro Area",44415
+46820,"Vermillion, SD Micro Area",37198
+46860,"Vernal, UT Micro Area",59730
+46900,"Vernon, TX Micro Area",40105
+46980,"Vicksburg, MS Micro Area",40404
+47020,"Victoria, TX Metro Area",47994
+47080,"Vidalia, GA Micro Area",32338
+47180,"Vincennes, IN Micro Area",39523
+47220,"Vineland-Millville-Bridgeton, NJ Metro Area",50651
+47260,"Virginia Beach-Norfolk-Newport News, VA-NC Metro Area",57605
+47300,"Visalia-Porterville, CA Metro Area",43851
+47340,"Wabash, IN Micro Area",43157
+47380,"Waco, TX Metro Area",40672
+47420,"Wahpeton, ND-MN Micro Area",47392
+47460,"Walla Walla, WA Micro Area",45575
+47500,"Walterboro, SC Micro Area",33263
+47540,"Wapakoneta, OH Micro Area",52018
+47580,"Warner Robins, GA Metro Area",55098
+47620,"Warren, PA Micro Area",41286
+47660,"Warrensburg, MO Micro Area",44985
+47700,"Warsaw, IN Micro Area",50217
+47780,"Washington, IN Micro Area",44592
+47820,"Washington, NC Micro Area",40653
+47900,"Washington-Arlington-Alexandria, DC-VA-MD-WV Metro Area",85660
+47920,"Washington Court House, OH Micro Area",39599
+47940,"Waterloo-Cedar Falls, IA Metro Area",46503
+47980,"Watertown, SD Micro Area",43459
+48020,"Watertown-Fort Atkinson, WI Micro Area",54769
+48060,"Watertown-Fort Drum, NY Micro Area",43410
+48100,"Wauchula, FL Micro Area",37466
+48140,"Wausau, WI Metro Area",53471
+48180,"Waycross, GA Micro Area",36151
+48220,"Weatherford, OK Micro Area",42108
+48300,"Wenatchee-East Wenatchee, WA Metro Area",48685
+48460,"West Plains, MO Micro Area",35282
+48500,"West Point, MS Micro Area",31727
+48540,"Wheeling, WV-OH Metro Area",37739
+48580,"Whitewater, WI Micro Area",54487
+48620,"Wichita, KS Metro Area",48611
+48660,"Wichita Falls, TX Metro Area",44064
+48700,"Williamsport, PA Metro Area",42689
+48740,"Willimantic, CT Micro Area",59370
+48780,"Williston, ND Micro Area",55396
+48820,"Willmar, MN Micro Area",49512
+48900,"Wilmington, NC Metro Area",46980
+48940,"Wilmington, OH Micro Area",46261
+48980,"Wilson, NC Micro Area",38596
+49020,"Winchester, VA-WV Metro Area",51188
+49060,"Winfield, KS Micro Area",40749
+49100,"Winona, MN Micro Area",44217
+49180,"Winston-Salem, NC Metro Area",45888
+49260,"Woodward, OK Micro Area",49672
+49300,"Wooster, OH Micro Area",48375
+49340,"Worcester, MA Metro Area",64152
+49380,"Worthington, MN Micro Area",43040
+49420,"Yakima, WA Metro Area",42877
+49460,"Yankton, SD Micro Area",47124
+49500,"Yauco, PR Metro Area",13911
+49540,"Yazoo City, MS Micro Area",27356
+49620,"York-Hanover, PA Metro Area",57494
+49660,"Youngstown-Warren-Boardman, OH-PA Metro Area",41474
+49700,"Yuba City, CA Metro Area",49190
+49740,"Yuma, AZ Metro Area",40340
+49780,"Zanesville, OH Micro Area",39538

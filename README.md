@@ -5,8 +5,11 @@ README
 The accompanying script computes the quantitative results reported in “Ride-Sharing the Wealth: Effects of Uber and Lyft on Jobs, Wages and Regional GDP” and requires the following four files implemented in R 4.1.0 or a more recent edition.  Please note that cloud-based platforms like CodeOcean may not contain the necessary dependencies to run this script, and it may need to be downloaded and run locally.
 
 2025-09-14 Nature Cities Script.R
+
 2025-09-14 TNC Dataset Inflation Adjusted.csv
+
 2025-09-14 Median Household Income 2010.csv
+
 2025-09-14 Population Density 2010.csv
 
 The first CSV dataset is needed for all econometric models; the second two are for reproducing scatterplots in the supplementary information (SI).
